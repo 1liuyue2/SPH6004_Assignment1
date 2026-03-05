@@ -1,1 +1,1 @@
-# SPH6004_Assignment1
+# SPH6004_Individual Assignment
